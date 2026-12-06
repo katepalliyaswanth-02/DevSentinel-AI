@@ -39,13 +39,15 @@ flowchart TD
     S --> P[AST and Bandit]
 ```
 The frontend collects inputs and sends JSON requests. FastAPI validates requests, checks authentication for developer tools, invokes the relevant service and returns structured results. The browser renders results and supports exports where implemented. User-submitted Python is analyzed rather than executed by the server.
-Project structure
-Key files from the development workflow (not an exhaustive repository inventory):
 
-//*
----
+
+## Project Structure
+
+```text
 devsentinel-ai/
-├── .github/workflows/ci.yml
+├── .github/
+│   └── workflows/
+│       └── ci.yml
 ├── .gitignore
 ├── README.md
 ├── backend/
@@ -53,11 +55,13 @@ devsentinel-ai/
 │   ├── requirements.txt
 │   ├── app/
 │   │   ├── main.py
-│   │   ├── core/             # database.py, security.py
-│   │   ├── schemas/          # request and response models
-│   │   ├── routes/           # FastAPI routers
-│   │   └── services/         # analysis and business logic
-│   └── tests/               # pytest tests
+│   │   ├── core/
+│   │   │   ├── database.py
+│   │   │   └── security.py
+│   │   ├── schemas/
+│   │   ├── routes/
+│   │   └── services/
+│   └── tests/
 └── frontend/
     ├── package.json
     ├── vite.config.ts
@@ -67,13 +71,17 @@ devsentinel-ai/
         ├── main.tsx
         ├── index.css
         ├── components/
-        ├── context/AuthContext.tsx
+        ├── context/
+        │   └── AuthContext.tsx
         ├── pages/
-        ├── services/api.ts
-        └── types/index.ts
+        ├── services/
+        │   └── api.ts
+        └── types/
+            └── index.ts
+```
 
----   
-//*
+
+
 1. Prerequisites
 Install Git, Python (3.12 recommended to match the deployment target), Node.js compatible with the project's Vite version, npm and VS Code. Create GitHub, Render and Vercel accounts. The following commands use Windows PowerShell.
 2. Clone the project
