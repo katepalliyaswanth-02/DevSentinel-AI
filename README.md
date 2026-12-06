@@ -42,6 +42,7 @@ The frontend collects inputs and sends JSON requests. FastAPI validates requests
 Project structure
 Key files from the development workflow (not an exhaustive repository inventory):
 ----
+//*
 devsentinel-ai/
 ├── .github/workflows/ci.yml
 ├── .gitignore
@@ -71,6 +72,7 @@ devsentinel-ai/
         └── types/index.ts
 
 -----    
+//*
 1. Prerequisites
 Install Git, Python (3.12 recommended to match the deployment target), Node.js compatible with the project's Vite version, npm and VS Code. Create GitHub, Render and Vercel accounts. The following commands use Windows PowerShell.
 2. Clone the project
