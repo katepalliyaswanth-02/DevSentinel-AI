@@ -9,3 +9,4 @@ httpx
 bandit
 pytest
 pydantic-settings
+email-validator
