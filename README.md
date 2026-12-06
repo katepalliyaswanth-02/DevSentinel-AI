@@ -41,7 +41,7 @@ flowchart TD
 The frontend collects inputs and sends JSON requests. FastAPI validates requests, checks authentication for developer tools, invokes the relevant service and returns structured results. The browser renders results and supports exports where implemented. User-submitted Python is analyzed rather than executed by the server.
 Project structure
 Key files from the development workflow (not an exhaustive repository inventory):
-//*
+----
 devsentinel-ai/
 ├── .github/workflows/ci.yml
 ├── .gitignore
@@ -70,7 +70,7 @@ devsentinel-ai/
         ├── services/api.ts
         └── types/index.ts
 
-//*        
+-----    
 1. Prerequisites
 Install Git, Python (3.12 recommended to match the deployment target), Node.js compatible with the project's Vite version, npm and VS Code. Create GitHub, Render and Vercel accounts. The following commands use Windows PowerShell.
 2. Clone the project
