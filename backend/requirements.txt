@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+psycopg[binary]
+python-dotenv
+pyjwt
+pwdlib[argon2]
+python-multipart
+httpx
+bandit
+pytest
+pydantic-settings
